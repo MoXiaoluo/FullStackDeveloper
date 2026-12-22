@@ -40,7 +40,7 @@ importers:
     devDependencies:
       '@vitejs/plugin-vue':
         specifier: ^5.1.2
-        version: 5.2.4(vite@6.4.5(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2))(vue@3.5.43(typescript@5.9.3))
+        version: 5.2.4(vite@6.4.6(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2))(vue@3.5.43(typescript@5.9.3))
       autoprefixer:
         specifier: ^10.4.20
         version: 10.6.1(postcss@8.5.28)
@@ -54,8 +54,8 @@ importers:
         specifier: ^5.5.3
         version: 5.9.3
       vite:
-        specifier: ^6.4.5
-        version: 6.4.5(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2)
+        specifier: ^6.4.6
+        version: 6.4.6(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2)
       vue-tsc:
         specifier: ^2.0.29
         version: 2.2.12(typescript@5.9.3)
@@ -4142,8 +4142,8 @@ packages:
     resolution: {integrity: sha512-BNGbWLfd0eUPabhkXUVm0j8uuvREyTh5ovRa/dyow/BqAbZJyC+5fU+IzQOzmAKzYqYRAISoRhdQr3eIZ/PXqg==}
     engines: {node: '>= 0.8'}
 
-  vite@6.4.5:
-    resolution: {integrity: sha512-4enwjFfi4IwtEh0w+jPzpLVOFQiPHmmzPxcHXQOyEur47o6u0jE573DmGpjA+7irXoMLYRZD5ZaFUEneS3abPg==}
+  vite@6.4.6:
+    resolution: {integrity: sha512-RtsraAwEG68idOA6iUOoIpOlcSKROnf815aIq9qHTSrDNpLoBrBa12suyfcEd8qn0xwOVQI1Yhm1GbmTjF600A==}
     engines: {node: ^18.0.0 || ^20.0.0 || >=22.0.0}
     hasBin: true
     peerDependencies:
@@ -4327,7 +4327,7 @@ snapshots:
   '@angular-devkit/core@17.3.11(chokidar@3.6.0)':
     dependencies:
       ajv: 8.12.0
-      ajv-formats: 2.1.1(ajv@8.12.0)
+      ajv-formats: 2.1.1
       jsonc-parser: 3.2.1
       picomatch: 4.0.1
       rxjs: 7.8.1
@@ -5545,9 +5545,9 @@ snapshots:
 
   '@ungap/structured-clone@1.4.0': {}
 
-  '@vitejs/plugin-vue@5.2.4(vite@6.4.5(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2))(vue@3.5.43(typescript@5.9.3))':
+  '@vitejs/plugin-vue@5.2.4(vite@6.4.6(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2))(vue@3.5.43(typescript@5.9.3))':
     dependencies:
-      vite: 6.4.5(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2)
+      vite: 6.4.6(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2)
       vue: 3.5.43(typescript@5.9.3)
 
   '@volar/language-core@2.4.15':
@@ -5741,8 +5741,8 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  ajv-formats@2.1.1(ajv@8.12.0):
-    optionalDependencies:
+  ajv-formats@2.1.1:
+    dependencies:
       ajv: 8.12.0
 
   ajv-formats@3.0.1(ajv@8.20.0):
@@ -8559,7 +8559,7 @@ snapshots:
 
   vary@1.1.2: {}
 
-  vite@6.4.5(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2):
+  vite@6.4.6(@types/node@20.19.43)(jiti@1.21.7)(terser@5.51.2):
     dependencies:
       esbuild: 0.25.12
       fdir: 6.5.0(picomatch@4.0.7)
